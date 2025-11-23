@@ -1,0 +1,15 @@
+/* Import the Inter font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Merriweather:wght@400;700&display=swap');
+
+/* These 3 lines are the "injection" */
+/* They tell Tailwind to load its styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* A few global styles */
+body {
+  font-family: 'Inter', 'sans-serif';
+  color: #333;
+  background-color: #FFFFFF;
+}
